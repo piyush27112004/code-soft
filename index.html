@@ -1,44 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calculator</title>
+  <title>Piyush Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-  <div class="calculator">
-    <div class="display">
-      <div class="display-operation" id="operation"></div>
-      <div class="display-screen" id="screen">0</div>
+
+  <!-- Navbar -->
+  <nav>
+    <h2>Online Portfolio</h2>
+    <ul>
+      <li><a href="#">HOME</a></li>
+      <li><a href="#about">ABOUT ME</a></li>
+      <li><a href="#skills">SKILLS</a></li>
+      <li><a href="#works">WORKS</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>PIYUSH PATIDAR</h1>
+    <p>Aspiring B.Tech Computer Science student passionate about coding, problem solving, and innovation , eager to apply 
+technical skills and creativity to deliver impactful solutions.</p>
+    <a href="#contact" class="btn">Hire Me</a>
+    <img src="images/pp_img.jpg" alt="Profile Picture">
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>ABOUT ME</h2>
+    <p>
+      I am a Developer who blends expertise with industry know-how to guide your 
+      next property development. I specialize in web applications, mobile apps, 
+      and creating software solutions for businesses. My goal is to deliver 
+      user-friendly and scalable products.
+    </p>
+    <a href="images/resume.pdf" class="resume-btn" download>DOWNLOAD RESUME</a>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <h2>SKILLS</h2>
+    <div class="skill-box">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li>Python</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Node.js</li>
+        <li>MySQL Database</li>
+      </ul>
     </div>
-    <div class="buttons">
-      <button class="btn number" data-number="7">7</button>
-      <button class="btn number" data-number="8">8</button>
-      <button class="btn number" data-number="9">9</button>
-      <button class="btn operator" data-operator="/">÷</button>
-
-      <button class="btn number" data-number="4">4</button>
-      <button class="btn number" data-number="5">5</button>
-      <button class="btn number" data-number="6">6</button>
-      <button class="btn operator" data-operator="*">×</button>
-
-      <button class="btn number" data-number="1">1</button>
-      <button class="btn number" data-number="2">2</button>
-      <button class="btn number" data-number="3">3</button>
-      <button class="btn operator" data-operator="-">−</button>
-
-      <button class="btn operator" data-operator="+">+</button>
-      <button class="btn number zero" data-number="0">0</button>
-      <button class="btn decimal" data-action="decimal">.</button>
-      <button class="btn operator equals" data-action="equals">=</button>
-
-      <button class="btn clear" data-action="clear">C</button>
+    <div class="skill-box">
+      <h3>Soft Skills</h3>
+      <ul>
+        <li>Leadership</li>
+        <li>Problem Solving</li>
+        <li>Critical Thinking</li>
+        <li>Teamwork</li>
+        <li>Adaptability</li>
+      </ul>
     </div>
-  </div>
-  <script src="index.js"></script>
+  </section>
+
+  <!-- Works Section -->
+  <section class="works" id="works">
+    <h2>WORKS</h2>
+
+    <div class="project">
+      <h3>Library Management System</h3>
+      <span>Oct 2024 – Nov 2024</span>
+      <ul>
+        <li>Designed and developed a Python-based Library Management System to organize and manage book collections.</li>
+        <li>Implemented features such as adding books (title, author, ISBN), searching by title/author, removing books, and displaying inventory.</li>
+        <li>Reinforced knowledge of data persistence, search algorithms, and user interface design.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>E-Commerce Product Website</h3>
+      <span>Feb 2024 – Apr 2024</span>
+      <ul>
+        <li>Built a fully responsive e-commerce website using HTML, CSS, and JavaScript, with dynamic product listings and a real-time shopping cart.</li>
+        <li>Integrated secure checkout with payment gateway support to ensure safe transactions and user data protection.</li>
+        <li>Developed a Node.js back-end with RESTful APIs and MongoDB for product inventory, order tracking, and user authentication.</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>CONTACT ME</h2>
+    <p>📞 Phone: <a href="tel:9981341638">9981341638</a></p>
+    <p>📧 Email: <a href="mailto:patidarpiyush109@gmail.com">patidarpiyush109@gmail.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Piyush Patidar | All Rights Reserved</p>
+  </footer>
+
 </body>
-
 </html>
